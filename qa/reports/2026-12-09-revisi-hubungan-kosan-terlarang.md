@@ -12,6 +12,10 @@ Tanggal: 2026-12-09 | Lingkup: satu premis | Perintah: `python3 scripts/check.py
 - Bahasa adegan dikoreksi lintas relasi menjadi metaforis konsisten: serabi lempit, gunung kembar, dan burung.
 - Lapisan sensor ditambahkan pada Ratna, Bayu, Asih, dan Lastri: desah, napas terengah-engah, detak jantung, suhu napas, air liur, dan denyut tubuh.
 - Tautan `Continuation` ditambahkan di akhir PREMISE, PENGEMBANGAN, ANALISIS, dan HANDOFF untuk memudahkan kerja berlanjut.
+- Lastri-Bayu dikembangkan sebagai hubungan bertahap dengan tes rahasia dan adegan dewasa.
+- Interval adopsi-kematian diputuskan: adopsi setahun sebelum Lastri meninggal, Lastri meninggal enam bulan kemudian, Ikram tiga bulan sesudahnya.
+- Bayu diberi pilihan aktif untuk menghentikan rahasia baru dan menyerahkan bukti terbuka kepada Ratna serta Asih.
+- Klimaks memiliki tindakan nyata: penguncian bukti, penyerahan salinan kepada pengacara, dan keputusan Asih atas hidupnya.
 - Stakes keluarga diperjelas melalui rumah kos, reputasi ibu/pemilik kos, adopsi Asih, dan rasa aman kedua anak kandung.
 
 ## Verifikasi

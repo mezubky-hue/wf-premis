@@ -10,7 +10,7 @@
 - [x] Isolasi lolos (check.py isolation)
 
 ## Ringkasan
-Ratna, pemilik kos berusia 32 tahun dan ibu dua anak, membangun relasi intim bertahap dengan penyewa dewasa Bayu saat kos kosong dan suaminya Ikram tertahan Lebaran. Eskalasi bergerak dari tatap, sentuhan rambut, ciuman, sentuhan tangan pada burung, pelukan lidah, hingga jepit serabi lempit. Lastri memperluas kecurigaan, Asih berusia 19 tahun menjadi bagian dewasa dari jaringan Bayu, dan Ikram meninggalkan benih rahasia. Setelah Lastri dan Ikram meninggal, surat serta bukti mengungkap Ikram sebagai suami siri Lastri. Klimaks menguji pilihan Ratna untuk melindungi rumah, adopsi Asih, dan rasa aman anak-anak sambil menghadapi hasratnya.
+Ratna, pemilik kos berusia 32 tahun dan ibu dua anak, membangun relasi intim bertahap dengan penyewa dewasa Bayu saat kos kosong dan suaminya Ikram tertahan Lebaran. Eskalasi bergerak dari tatap, sentuhan rambut, ciuman, sentuhan tangan pada burung, pelukan lidah, hingga jepit serabi lempit. Lastri memperluas kecurigaan dan memiliki hubungan dewasa bertahap dengan Bayu, Asih berusia 19 tahun menjadi bagian dewasa dari jaringan Bayu, dan Ikram meninggalkan benih rahasia. Satu tahun sebelum kematian Lastri, adopsi Asih disahkan; Lastri meninggal enam bulan kemudian dan Ikram tiga bulan sesudahnya. Setelah Lastri dan Ikram meninggal, surat serta bukti mengungkap Ikram sebagai suami siri Lastri. Klimaks menguji pilihan Ratna untuk melindungi rumah, adopsi Asih, dan rasa aman anak-anak sambil menghadapi hasratnya.
 
 ## Bahan wf-story
 - Premis: Relasi terlarang antara pemilik kos dan penyewa dewasa berkembang bertahap, lalu berbenturan dengan rahasia suami siri tetangga dan konsekuensi adopsi.

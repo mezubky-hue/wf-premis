@@ -23,7 +23,7 @@
 | F05 | Koherensi | kritis | poin 10, poin 12 | Kronologi kematian, adopsi, dan pelibatan seksual Lastri/Asih saling bertumpuk dan belum layak untuk narasi dewasa. | Pisahkan: semua tokoh dewasa saat adegan seksual; Asih sudah 18 tahun; adopsi terjadi lebih awal atau kemudian secara logis; kematian menjadi pemicu twist akhir. | selesai |
 | F06 | Keberlanjutan | tinggi | poin 8, poin 12 | Banyak plot tidak diikat dengan waktu atau interval yang membuat rahasia dapat berkembang sepanjang novel. | Gunakan siklus waktu kosong kos, kunjungan Lastri, lebaran gagal, dan kejadian pascakematian sebagai engine tiga babak. | selesai |
 | F07 | Janji genre | sedang | poin 1, poin 7, poin 13 | Detail erotis perlu dibedakan dari sensasionalisme melalui bahasa visual, momentum, dan konsekuensi. | Pertahankan tahapan intim sebagai ekspresi kekuasaan, kehilangan kendali, gairah, dan grief dengan bahasa metaforis dewasa. | selesai |
-| F08 | Orisinalitas | sedang | poin 9, poin 12 | Twist suami siri dan adopsi berpotensi terasa sebagai kejutan pada kejadian terakhir. | Letakkan perhatian suami pada Asih dan reticensi Lastri sejak awal sebagai benih yang memiliki arti ganda dan dibayar kembali twist. | diterima |
+| F08 | Orisinalitas | sedang | poin 9, poin 12 | Hubungan Lastri-Bayu semula ringkas dan adopsi belum memiliki interval yang jelas. | Lastri dikembangkan lewat tes rahasia dan adegan dewasa; adopsi diberi interval setahun, kematian Lastri enam bulan kemudian, dan kematian Ikram tiga bulan sesudahnya. | selesai |
 
 ## Uji tekan
 | No | Pertanyaan | Jawaban | Bukti |
