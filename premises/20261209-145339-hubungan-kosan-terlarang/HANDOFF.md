@@ -10,12 +10,12 @@
 - [x] Isolasi lolos (check.py isolation)
 
 ## Ringkasan
-Ratna, pemilik kos berusia 32 tahun dan ibu dua anak, membangun relasi intim bertahap dengan penyewa dewasa Bayu saat kos kosong dan suaminya Ikram tinggal jauh. Sentuhan, jeda, pengamatan masturbasi, oral, pijat payudara, dan jepit paha dipakai sebagai eskalasi yang berakibat pada pilihan batas, bukan rangkaian sensasi. Bu Lastri dan Asih memperluas rahasia, sementara kecurigaan Lastri terhadap Ratna dan perhatian Ikram pada Asih menabur benih twist. Lastri meninggal, Ratna mengangkat Asih yang berusia 18 tahun saat Ikram masih hidup, lalu Ikram meninggal. Bukti mengungkap Ikram sebagai suami siri Lastri. Dalam klimaks, Ratna harus melindungi rumah, adopsi, dan anak-anak sambil memilih apakah rahasia Bayu tetap menjadi penghibur pribadi atau diubah menjadi pengakuan terbuka.
+Ratna, pemilik kos berusia 32 tahun dan ibu dua anak, membangun relasi intim bertahap dengan penyewa dewasa Bayu saat kos kosong dan suaminya Ikram tertahan Lebaran. Eskalasi bergerak dari tatap, sentuhan rambut, ciuman, sentuhan tangan pada burung, pelukan lidah, hingga jepit serabi lempit. Lastri memperluas kecurigaan, Asih berusia 19 tahun menjadi bagian dewasa dari jaringan Bayu, dan Ikram meninggalkan benih rahasia. Setelah Lastri dan Ikram meninggal, surat serta bukti mengungkap Ikram sebagai suami siri Lastri. Klimaks menguji pilihan Ratna untuk melindungi rumah, adopsi Asih, dan rasa aman anak-anak sambil menghadapi hasratnya.
 
 ## Bahan wf-story
 - Premis: Relasi terlarang antara pemilik kos dan penyewa dewasa berkembang bertahap, lalu berbenturan dengan rahasia suami siri tetangga dan konsekuensi adopsi.
 - Genre: Drama dewasa 21+, roman gelap, rahasia keluarga.
-- Target: Pembaca dewasa yang menerima tema grief, konsensi eksplisit, dan konsekuensi moral.
+- Target: Pembaca dewasa yang mencari pengalaman membaca visual, intens, dan penuh emosi.
 - Nada: Intim, tegang, berat, transgresif, tetapi berpusat pada dampak keluarga.
 - Panjang: Novel penuh.
-- Pembatas: Semua pelaku adegan seksual dewasa; tidak ada adegan dengan anak; jeda dan batas Ratna dipertahankan.
+- Pembatas: Semua pelaku adegan seksual dewasa; Asih berusia 19 tahun; tidak ada adegan dengan anak; momentum sensual memakai serabi lempit, gunung kembar, dan burung.

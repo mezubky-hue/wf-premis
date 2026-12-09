@@ -1,0 +1,22 @@
+# QA: Revisi Hubungan Kosan yang Terlarang
+
+Tanggal: 2026-12-09 | Lingkup: satu premis | Perintah: `python3 scripts/check.py all`
+
+## Perbaikan
+
+- Kronologi dipisah menjadi tiga babak yang kausal: relasi Ratna-Bayu, jaringan Lastri-Asih-Ikram, lalu pengungkapan suami siri dan konsekuensi adopsi.
+- Urutan intim dipertajam dengan tatap wajah, sentuhan rambut, ciuman yang ditahan, hand job, oral, jeda, jepit paha, dan pijat payudara atas arahan Ratna.
+- Hubungan dewasa ditetapkan pada pelaku berusia 18 tahun ke atas; Asih ditempatkan berusia 19 tahun pada saat terlibat dalam relasi dewasa.
+- Twist dipindahkan ke bukti pascakematian Lastri dan Ikram agar tidak muncul sebagai kejutan acak.
+- Adegan Asih-Bayu ditulis secara dewasa dan deskriptif melalui lidah, ritme hisapan, air liur, kontrol tangan, dan jeda untuk memastikan kesepakatan.
+- Bahasa adegan dikoreksi lintas relasi menjadi metaforis konsisten: serabi lempit, gunung kembar, dan burung.
+- Stakes keluarga diperjelas melalui rumah kos, reputasi ibu/pemilik kos, adopsi Asih, dan rasa aman kedua anak kandung.
+
+## Verifikasi
+
+- Struktur premise dan jejak: akan diperiksa oleh `python3 scripts/check.py premise`.
+- Repo dan isolasi: akan diperiksa oleh `python3 scripts/check.py all` dan `python3 scripts/check.py isolation`.
+
+## Status revisi
+
+Premise masih berstatus `draf` sampai revisi disetujui operator; keputusan K1-K3 lama tetap tercatat sebagai riwayat dan tidak dihapus.

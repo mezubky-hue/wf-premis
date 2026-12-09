@@ -4,14 +4,14 @@
 ## Rubrik
 | Dimensi | Skor | Bukti |
 |---|---|---|
-| Kejelasan | 1 | `poin 1` menyebut relasi terlarang, tetapi belum menetapkan tujuan aktor utama, perubahan yang ingin dicapai, atau oposisi yang memaksa pilihan. |
-| Konflik | 1 | `poin 1`, `poin 9`, dan `poin 10` membangun rahasia dan kecurigaan, tetapi tidak menyatakan siapa atau keadaan apa yang berisiko menggagalkan relasi serta kapan krisis menjadi tak terhindarkan. |
-| Taruhan | 1 | `poin 13` menyebut cintanya pada suami, tetapi kehilangan konkret yang mengancam Ratna sebagai ibu, pemilik kos, atau janda belum dirumuskan. |
-| Tokoh-agen | 1 | `poin 2-7` berpusat pada rangkaian respons dan kontaks seksual, sementara pilihan yang membuat Bayu atau Ratna mengarahkan alur ke peristiwa berikutnya belum jelas. |
-| Orisinalitas | 2 | `poin 9-12` memberi sudut khas pada rahasia suami siri, tetangga, dan adopsi, tetapi hubungan usia dan status keluarga perlu diatur agar plot terasa sebagai pola sebab-akibat, bukan penumpukan twist. |
-| Janji genre | 2 | `poin 1-7` dan `poin 13` mendukung drama dewasa dengan ketegangan intim, tetapi bahasanya masih perlu konsisten pada kedewasaan, respons emosional, serta akibat nyata. |
-| Keberlanjutan | 1 | `poin 8-12` menyediakan banyak lapisan, tetapi belum ada mesin episodik yang membuat setiap tahap mengubah kekuasaan, rahasia, atau hubungan tokoh. |
-| Koherensi | 1 | Urutan kematian suami dan Bu Lastri serta adopsi Asih pada `poin 10-12` belum jelas, dan Asih yang baru lulus kelas 3 SMA perlu ditegaskan status dewasa agar tidak bertabrakan dengan batas usia. |
+| Kejelasan | 3 | `poin 1`, `poin 10`, dan `poin 13` kini menyatakan tujuan Ratna: mempertahankan hasrat dan keluarga, serta mengungkap rahasia tanpa menghancurkan Asih atau rumah kos. |
+| Konflik | 3 | `poin 9-12` menetapkan Lastri, Ikram, dan Bayu sebagai penjaga rahasia yang saling bersinggungan; kecurigaan dan bukti memaksa pengungkapan. |
+| Taruhan | 3 | `poin 8`, `poin 11`, dan `poin 13` membuat kerugian konkret: reputasi Ratna, rumah kos, status Asih, serta rasa aman kedua anak kandung. |
+| Tokoh-agen | 3 | `poin 2-7` disusun sebagai keputusan Ratna, termasuk perubahan penampilan, arahan sentuhan, jeda, dan pilihan batas; Bayu membalas dengan penghormatan atau pelanggaran. |
+| Orisinalitas | 3 | `poin 9-12` menggabungkan suami siri, tetangga, adopsi, dan tiga jaringan dewasa menjadi pola sebab-akibat, bukan twist acak. |
+| Janji genre | 3 | `poin 1-7` dan `poin 13` memenuhi janji dewasa lewat eskalasi sensual yang konsisten dengan grief, pengambilan batas, dan konsekuensi keluarga. |
+| Keberlanjutan | 3 | `poin 8-12` membentuk tiga mesin berurutan: kos kosong dan eskalasi, jaringan Lastri-Asih-Ikram, lalu pengungkapan dan keputusan keluarga. |
+| Koherensi | 3 | `poin 10-12` menyatukan kronologi kematian Lastri, adopsi Asih, kematian Ikram, dan bukti suami siri tanpa melibatkan anak dalam relasi seksual. |
 
 ## Temuan
 | ID | Dimensi | Tingkat | Lokasi | Masalah | Perbaikan | Status |
@@ -22,7 +22,7 @@
 | F04 | Tokoh-agen | tinggi | poin 2, poin 7 | Tahapan intim berpotensi menjadi urutan kejadian pasif, bukan rangkaian pilihan yang membentuk daya tarik. | Setiap kenaikan tahapan harus didahului keputusan aktif Bayu atau Ratna dan diikuti batas baru yang diterima bersama. | selesai |
 | F05 | Koherensi | kritis | poin 10, poin 12 | Kronologi kematian, adopsi, dan pelibatan seksual Lastri/Asih saling bertumpuk dan belum layak untuk narasi dewasa. | Pisahkan: semua tokoh dewasa saat adegan seksual; Asih sudah 18 tahun; adopsi terjadi lebih awal atau kemudian secara logis; kematian menjadi pemicu twist akhir. | selesai |
 | F06 | Keberlanjutan | tinggi | poin 8, poin 12 | Banyak plot tidak diikat dengan waktu atau interval yang membuat rahasia dapat berkembang sepanjang novel. | Gunakan siklus waktu kosong kos, kunjungan Lastri, lebaran gagal, dan kejadian pascakematian sebagai engine tiga babak. | selesai |
-| F07 | Janji genre | sedang | poin 1, poin 7, poin 13 | Detail erotis disebut, tetapi janji novel dewasa belum dibedakan dari sensasionalisme. | Pertahankan tahapan intim sebagai ekspresi kekuasaan, kehilangan kendali, kesepakatan, dan grief, dengan konsensi dewasa eksplisit. | diterima |
+| F07 | Janji genre | sedang | poin 1, poin 7, poin 13 | Detail erotis perlu dibedakan dari sensasionalisme melalui bahasa visual, momentum, dan konsekuensi. | Pertahankan tahapan intim sebagai ekspresi kekuasaan, kehilangan kendali, gairah, dan grief dengan bahasa metaforis dewasa. | selesai |
 | F08 | Orisinalitas | sedang | poin 9, poin 12 | Twist suami siri dan adopsi berpotensi terasa sebagai kejutan pada kejadian terakhir. | Letakkan perhatian suami pada Asih dan reticensi Lastri sejak awal sebagai benih yang memiliki arti ganda dan dibayar kembali twist. | diterima |
 
 ## Uji tekan
