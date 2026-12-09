@@ -63,6 +63,10 @@ Rara hampir membatalkan kunjungan kampung karena perubahan jadwal; Raka jatuh sa
 
 Bayu berhenti mengizinkan hubungan rahasia baru setelah menyadari ia telah memegang tiga dunia sekaligus. Ia memberi Ratna waktu untuk membaca bukti, menolak tuntutan Lastri untuk menyembunyikan surat, dan menyerahkan bukti terbuka kepada Ratna serta Asih. Bayu tidak lagi menjadi pemegang rahasia, melainkan saksi yang dapat dipercaya.
 
+## Pilihan Lastri
+
+Lastri mempertahankan hubungan rahasia dengan Ikram karena ia mencintai kepastian yang diberikan keluarga kecilnya, meski Ikram selalu pulang kepada Ratna. Ia menyimpan rasa duka atas posisi yang tidak pernah diakui dan tetap memilih Bayu sebagai penghubung rahasia, bukan sebagai pengganti Ikram. Sebelum meninggal, Lastri meminta Bayu menjaga bukti dan tidak menggunakan Asih sebagai alat balas dendam.
+
 ## Pilihan Asih
 
 Asih menuntut suara sebelum adopsi. Ia berhak menerima atau menolak rumah Ratna, menuntut fakta tentang Lastri dan Ikram ditulis sebagai sejarah keluarga, dan tidak mau dijadikan alat tutup rahasia. Pilihannya dapat berupa tetap tinggal, hidup mandiri, atau menjaga hubungan terbatas dengan Ratna.

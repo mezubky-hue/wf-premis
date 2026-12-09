@@ -25,6 +25,9 @@ Tanggal: 2026-12-09 | Lingkup: satu premis | Perintah: `python3 scripts/check.py
 - Struktur premise dan jejak: akan diperiksa oleh `python3 scripts/check.py premise`.
 - Repo dan isolasi: akan diperiksa oleh `python3 scripts/check.py all` dan `python3 scripts/check.py isolation`.
 
+- Audit pemulihan memastikan kalimat twist Ikram-Lastri-Asih tidak terputus, motivasi Lastri ditambahkan sebagai cinta dan rasa duka atas status rahasianya, serta desah Lastri dan pilihan Bayu tidak lagi menyebut frasa cacat.
+- Teks Asli tetap utuh dan dihash; penyempurnaan Asih menjadi 19 tahun tercatat sebagai Jejak, bukan penggantian teks Asli.
+
 ## Status revisi
 
-Premise berstatus `siap`; denyut, semburan hangat, dan tautan continuation termasuk dalam versi final yang telah diperiksa.
+Premise berstatus `siap`; denyut, semburan hangat, tautan continuation, motivasi Lastri, dan handoff dua file termasuk dalam versi final yang telah diperiksa.
