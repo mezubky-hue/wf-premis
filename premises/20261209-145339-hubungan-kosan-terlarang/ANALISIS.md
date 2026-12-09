@@ -33,3 +33,6 @@
 | Q3 | Kegagalan Bayu menjaga batas berisiko merusak reputasi Ratna, mengancam rumah kos, mengganggu anak-anak, dan menjadikan Asih korban status keluarga yang sebelumnya ia lindungi. | Harga kegagalan jatuh pada Ratna, Asih, dan anak-anak. | poin 8, poin 11, poin 12 |
 | Q4 | Premis keluar dari cliche perselingkuhan dengan menjadikan rahasia suami siri sebagai lapisan masa lalu, grief sebagai motif emosi, dan adopsi sebagai konsekuensi keluarga yang masih hidup. | Twist memiliki dampak masa kini karena mengubah status keluarga dan perlindungan Asih. | poin 9, poin 10, poin 11, poin 13 |
 | Q5 | Kisah bertahan lewat tiga mesin: eskalasi intim, kecurigaan Lastri yang mempersempit ruang rahasia, dan penyingkapan bukti suami siri setelah kematian. | Setiap babak mengubah kekuasaan, hubungan, atau bukti yang dimiliki tokoh. | poin 2, poin 9, poin 10 |
+
+### Continuation
+Lanjutkan ke [PENGEMBANGAN.md](PENGEMBANGAN.md), lalu gunakan [HANDOFF.md](HANDOFF.md) untuk serah-terima.

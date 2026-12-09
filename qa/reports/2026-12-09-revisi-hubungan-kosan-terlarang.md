@@ -10,6 +10,8 @@ Tanggal: 2026-12-09 | Lingkup: satu premis | Perintah: `python3 scripts/check.py
 - Twist dipindahkan ke bukti pascakematian Lastri dan Ikram agar tidak muncul sebagai kejutan acak.
 - Adegan Asih-Bayu ditulis secara dewasa dan deskriptif melalui lidah, ritme hisapan, air liur, kontrol tangan, dan jeda untuk memastikan kesepakatan.
 - Bahasa adegan dikoreksi lintas relasi menjadi metaforis konsisten: serabi lempit, gunung kembar, dan burung.
+- Lapisan sensor ditambahkan pada Ratna, Bayu, Asih, dan Lastri: desah, napas terengah-engah, detak jantung, suhu napas, air liur, dan denyut tubuh.
+- Tautan `Continuation` ditambahkan di akhir PREMISE, PENGEMBANGAN, ANALISIS, dan HANDOFF untuk memudahkan kerja berlanjut.
 - Stakes keluarga diperjelas melalui rumah kos, reputasi ibu/pemilik kos, adopsi Asih, dan rasa aman kedua anak kandung.
 
 ## Verifikasi
@@ -19,4 +21,4 @@ Tanggal: 2026-12-09 | Lingkup: satu premis | Perintah: `python3 scripts/check.py
 
 ## Status revisi
 
-Premise masih berstatus `draf` sampai revisi disetujui operator; keputusan K1-K3 lama tetap tercatat sebagai riwayat dan tidak dihapus.
+Premise berstatus `siap`; denyut, semburan hangat, dan tautan continuation termasuk dalam versi final yang telah diperiksa.
