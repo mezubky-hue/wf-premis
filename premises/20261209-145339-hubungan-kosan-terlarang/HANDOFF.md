@@ -18,7 +18,7 @@ Ratna, pemilik kos berusia 32 tahun dan ibu dua anak, membangun relasi intim ber
 - Target: Pembaca dewasa yang mencari pengalaman membaca visual, intens, dan penuh emosi.
 - Nada: Intim, tegang, berat, transgresif, tetapi berpusat pada dampak keluarga.
 - Panjang: Novel penuh.
-- Pembatas: Semua pelaku adegan seksual dewasa; Asih berusia 19 tahun; tidak ada adegan dengan anak; momentum sensual memakai desah, napas terengah-engah, detak jantung, denyut burung, serabi lempit hangat dan licin, semburan hangat, gunung kembar, dan lidah.
+- Pembatas: Semua pelaku adegan seksual dewasa; Asih berusia 19 tahun; tidak ada adegan dengan anak.
 
 ### Continuation
-Kembali ke [PREMISE.md](PREMISE.md) untuk kronologi lengkap, atau buka [PENGEMBANGAN.md](PENGEMBANGAN.md) untuk elemen cerita dan cabang.
+Detail lengkap, bahan adegan, urutan sensorik, kronologi, dan pembatas sensual tersedia di [HANDOFF-LANJUTAN.md](HANDOFF-LANJUTAN.md). Untuk kembali ke sumber utama, buka [PREMISE.md](PREMISE.md).
