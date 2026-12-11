@@ -586,7 +586,17 @@ def selftest():
     def fresh():
         n[0] += 1
         dst = work / f"r{n[0]}"
-        shutil.copytree(SELF, dst, ignore=shutil.ignore_patterns(".git", "qa", "__pycache__"))
+        base_ignore = shutil.ignore_patterns(".git", "qa", "__pycache__")
+
+        def ignore(dirpath, names):
+            skip = set(base_ignore(dirpath, names))
+            if pathlib.Path(dirpath) == SELF / "premises":  # real premises are not part of the fixture
+                skip |= {x for x in names if x != ".gitkeep"}
+            return skip
+
+        shutil.copytree(SELF, dst, ignore=ignore)
+        lk = dst / "links.md"  # real link rows are not part of the fixture either
+        lk.write_text("\n".join(l for l in read(lk).splitlines() if not re.match(r"\| L\d{2} \|", l)) + "\n", encoding="utf-8")
         ex = sorted(p for p in (dst / "examples").iterdir() if p.is_dir())
         if len(ex) < 2:
             raise SystemExit("selftest needs 2 premises in examples/")
