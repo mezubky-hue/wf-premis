@@ -6,7 +6,8 @@ Operating rules for any AI agent or model running this workflow. Instructions ar
 
 1. This file, then [`WORKFLOW.md`](WORKFLOW.md).
 2. Active premise only: `premises/<id>/**`. Settings: [`config/defaults.md`](config/defaults.md). Method: [`docs/method.md`](docs/method.md) at P1 and P3-P5.
-3. `templates/` when creating artifacts. `prompts/` is passive: run only when the operator sends it.
+3. `docs/genres/<modul>.md` when the premise sets `modul`. Tooling: `python3 scripts/check.py new|status|export`.
+4. `templates/` when creating artifacts. `prompts/` is passive: run only when the operator sends it.
 
 ## Isolation fence
 

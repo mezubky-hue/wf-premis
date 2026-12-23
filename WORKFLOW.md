@@ -37,7 +37,7 @@ Gate failed: fix the cause; never change the gate. At most 2 repair rounds per g
 
 ## Procedure
 
-- **P0** Create `premises/<id>/` with `id = YYYYMMDD-HHmmss-slug` (UTC; on collision add a numeric suffix). Copy the templates. Paste the original verbatim, numbering points in the given order without rewording. Ask at most 3 questions, only about intent (form, genre, audience, length) and must-keep/avoid; otherwise assume and log in `Terbuka`. Write the hash from `python3 scripts/check.py hash premises/<id>`.
+- **P0** (shortcut: `python3 scripts/check.py new <slug> <points-file> [--modul misteri]` does folder, templates, numbering, and hash) Create `premises/<id>/` with `id = YYYYMMDD-HHmmss-slug` (UTC; on collision add a numeric suffix). Copy the templates. Paste the original verbatim, numbering points in the given order without rewording. Ask at most 3 questions, only about intent (form, genre, audience, length) and must-keep/avoid; otherwise assume and log in `Terbuka`. Write the hash from `python3 scripts/check.py hash premises/<id>`.
 - **P1** Score the rubric ([`docs/method.md`](docs/method.md)). Findings must be specific and checkable; no praise filler. Do not rewrite yet.
 - **P2** Rewrite into `Terkini`: fix findings, keep every point's intent, fill `Jejak` (dipertahankan, diperhalus, digabung, dibuang). Resolve ambiguity by choosing and logging the assumption in `Terbuka`.
 - **P3** Fill the 8 elements with premise-specific choices, not generic filler. New material is `tambahan`.

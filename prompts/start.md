@@ -30,3 +30,21 @@ Link premises [idA] and [idB]. Direction: A→B | B→A | A↔B. Type: semesta-b
 Scope (category: item; no wildcards): [...]
 Record it in links.md, quoting this instruction and today's date, then run check.py isolation.
 ```
+
+## Quick start (idea only)
+
+```text
+Buat premis [genre] dari ide ini: [ide bebas, atau "usulkan"]. Ikuti AGENTS.md. Satu premis saja; berhenti di titik keputusan.
+```
+
+## Keep developing (before K3)
+
+```text
+Kembangkan premises/[id]: [ide baru / bagian yang mau diubah]. Jangan ubah Asli. Perbarui Terkini dan berkas terkait, catat keputusan saya, jalankan check.py premise, lalu laporkan apa yang terdampak.
+```
+
+## Hand off to wf-story
+
+```text
+Serah terima premises/[id]. Setelah K3, jalankan check.py export dan berikan hasilnya untuk saya tempel di wf-story.
+```

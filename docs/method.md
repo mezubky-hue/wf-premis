@@ -27,6 +27,9 @@ Row: `ID | Dimensi | Tingkat | Lokasi | Masalah | Perbaikan | Status`. Tingkat: 
 - Jejak statuses: dipertahankan (kept), diperhalus (refined), digabung (merged), dibuang (dropped; operator-only).
 - Resolve ambiguity by choosing and logging the assumption in `Terbuka` (fakta, turunan, asumsi).
 
+- Premise line check: protagonist, the struggle against an opposing force, and what is lost. Add the hook or irony: what makes this person the worst or most unlikely one for this problem.
+- Genre module: when `modul` is not `none`, also follow `docs/genres/<modul>.md`.
+
 ## Deepen (P3): 8 elements
 
 Protagonis (want and need), Gangguan (disruption), Tujuan, Lawan, Taruhan, Eskalasi (at least 3 rising beats), Klimaks-akhir, Gagasan pengendali (theme as value change plus cause; name the counter-idea). Each cell is a specific choice tied to `poin N` or `tambahan`.

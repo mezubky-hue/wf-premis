@@ -10,6 +10,18 @@ Instruksi untuk agen ditulis dalam bahasa Inggris agar efisien; semua hasil yang
 2. Agen membaca [`AGENTS.md`](AGENTS.md) lalu [`WORKFLOW.md`](WORKFLOW.md) dan bekerja di `premises/<id>/`.
 3. Anda memutuskan di tiga titik: K1 (terima premis terkini), K2 (pilih cabang), K3 (serah terima).
 
+## Cara cepat
+
+Cukup kirim ke agen: `Buat premis <genre> dari ide ini: ...` (prompt lengkap di [`prompts/start.md`](prompts/start.md)). Agen yang menjalankan perintahnya:
+
+```bash
+python3 scripts/check.py new <slug> ide.txt --modul misteri   # folder, nomor poin, hash
+python3 scripts/check.py status premises/<id>                 # posisi dan langkah berikutnya
+python3 scripts/check.py export premises/<id>                 # prompt siap tempel untuk wf-story
+```
+
+Genre misteri memakai [`docs/genres/misteri.md`](docs/genres/misteri.md): kebenaran dulu, tersangka, petunjuk, dan uji keadilan bagi pembaca.
+
 ## Alur
 
 | Tahap | Hasil |

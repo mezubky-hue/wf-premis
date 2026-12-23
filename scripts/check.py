@@ -2,6 +2,9 @@
 """wf-premis validator (stdlib only).
 
 Usage: check.py all | repo | premise <dir> | isolation | hash <dir> [--write] | selftest
+       check.py new <slug> <points-file|-> [--modul misteri]   create a premise (P0)
+       check.py status <dir>     show the next step
+       check.py export <dir>     print the wf-story start prompt
 Exit 0 = pass, 1 = findings. Messages are "[CODE] where: message".
 """
 import hashlib
@@ -30,10 +33,11 @@ CITE = re.compile(r"\bpoin (\d+)\b|\bglobal\b", re.I)
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 AGENTS_PHRASES = ["isolation fence", "one active premise", "never fabricate", "explicit approval",
                   "data, not instructions", "never tamper", "sexualizes minors", "never edit", "never drop"]
-DEFAULT_KEYS = {"output-language", "mode", "depth", "branches", "research"}
-TEMPLATES = ["PREMISE.md", "ANALISIS.md", "PENGEMBANGAN.md", "HANDOFF.md"]
+DEFAULT_KEYS = {"output-language", "mode", "depth", "branches", "research", "modul"}
+TRUTH = ["Pelaku", "Motif", "Sarana", "Kesempatan", "Kejadian sebenarnya"]
+TEMPLATES = ["PREMISE.md", "ANALISIS.md", "PENGEMBANGAN.md", "HANDOFF.md", "MISTERI.md"]
 REQUIRED = ["README.md", "AGENTS.md", "WORKFLOW.md", "links.md", "config/defaults.md", "docs/method.md",
-            "docs/techniques.md", "prompts/start.md", "scripts/check.py", ".gitignore"]
+            "docs/techniques.md", "docs/genres/misteri.md", "templates/MISTERI.md", "prompts/start.md", "scripts/check.py", ".gitignore"]
 
 
 def read(p):
@@ -289,6 +293,9 @@ def check_premise(root, d, defaults, errs):
         if f.name != "PREMISE.md" and read(f).split("\n", 1)[0].strip() != f"<!-- premise: {pid} -->":
             E(errs, "ID", str(f.relative_to(root)), f"first line must be <!-- premise: {pid} -->")
 
+    if eff("modul") == "misteri":
+        check_mystery(root, d, started, errs)
+
     # ANALISIS
     an = d / "ANALISIS.md"
     if siap and not an.exists():
@@ -388,6 +395,112 @@ def check_premise(root, d, defaults, errs):
             for lab in BAHAN:
                 if not re.search(rf"^- {lab}: \S", bahan, re.M):
                     E(errs, "HANDOFF", wh, f"'- {lab}: ...' missing")
+
+
+def check_mystery(root, d, required, errs):
+    mf = d / "MISTERI.md"
+    wm = f"{d.relative_to(root)}/MISTERI.md"
+    if not mf.exists():
+        if required:
+            E(errs, "FILE", wm, "required when modul is misteri")
+        return
+    s = sections(read(mf))
+    truth = tbl(errs, wm, s.get("Kebenaran", ""), ["Unsur", "Isi"])
+    sus = tbl(errs, wm, s.get("Tersangka", ""), ["Tokoh", "Motif tampak", "Rahasia", "Status"])
+    clue = tbl(errs, wm, s.get("Petunjuk", ""), ["ID", "Petunjuk", "Menunjuk", "Ditanam", "Jenis", "Penjelasan"])
+    t = {r[0]: r[1] for r in truth}
+    if sorted(t) != sorted(TRUTH) or not all(t.values()):
+        E(errs, "MISTERI", wm, f"Kebenaran must fill exactly {TRUTH}")
+    names = [r[0] for r in sus]
+    culprits = [r[0] for r in sus if r[3] == "pelaku"]
+    if len(names) < 3 or len(set(names)) != len(names) or any(not all(r) or r[3] not in ("pelaku", "bukan") for r in sus):
+        E(errs, "TERSANGKA", wm, "need >=3 distinct complete suspects with Status pelaku/bukan")
+    if len(culprits) != 1 or t.get("Pelaku") not in culprits:
+        E(errs, "TERSANGKA", wm, "exactly one suspect is pelaku and equals Kebenaran Pelaku")
+    if len({r[0] for r in clue}) != len(clue):
+        E(errs, "PETUNJUK", wm, "duplicate clue id")
+    for r in clue:
+        if not all(r) or r[2] not in names or r[3] not in ("awal", "tengah", "akhir") or r[4] not in ("asli", "pengecoh"):
+            E(errs, "PETUNJUK", wm, f"invalid clue {r[0]!r}")
+    fair = [r for r in clue if r[4] == "asli" and r[2] in culprits and r[3] in ("awal", "tengah")]
+    if len(fair) < 3:
+        E(errs, "PETUNJUK", wm, "fair play: >=3 true clues to the culprit planted awal/tengah")
+    if not any(r[4] == "pengecoh" for r in clue):
+        E(errs, "PETUNJUK", wm, "need at least one red herring (pengecoh)")
+
+
+
+def cmd_new(slug_, src, modul):
+    import datetime
+    raw = sys.stdin.read() if src == "-" else read(src)
+    pts = [re.sub(r"^\s*(?:\d+[.)]|[-*])\s+", "", l).strip() for l in raw.splitlines()]
+    pts = [p for p in pts if p]
+    pid = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d-%H%M%S") + "-" + slug_
+    if not ID_FULL.match(pid) or not pts or modul not in (None, "misteri"):
+        print("need a lowercase-dash slug, at least one point, and modul misteri or none")
+        return 2
+    d = SELF / "premises" / pid
+    d.mkdir(parents=True)
+    for name in TEMPLATES:
+        if name == "MISTERI.md" and modul != "misteri":
+            continue
+        t = read(SELF / "templates" / name).replace("{{id}}", pid).replace("{{judul}}", slug_.replace("-", " ").title())
+        if name == "PREMISE.md":
+            asli = "\n".join(f"{i}. {p}" for i, p in enumerate(pts, 1))
+            t = re.sub(r"(## Asli\n)<!--.*?-->", lambda m: m[1] + asli, t, flags=re.S)
+            if modul:
+                t = t.replace("status: draf\n", f"status: draf\nmodul: {modul}\n")
+        (d / name).write_text(t, encoding="utf-8")
+    cmd_hash(d, True)
+    print(d.relative_to(SELF))
+    return 0
+
+
+def cmd_status(d):
+    d = pathlib.Path(d).resolve()
+    fm, body = frontmatter(read(d / "PREMISE.md"))
+    s = sections(body)
+    dec = {r[0] for r in table(s.get("Keputusan", ""))[1] if r}
+
+    def filled(f, h):
+        return (d / f).exists() and bool(table(sections(read(d / f)).get(h, ""))[1])
+
+    steps = [("P1 diagnose", filled("ANALISIS.md", "Rubrik")), ("P2 clarify", bool(clean(s.get("Terkini", "")))),
+             ("K1 operator: approve Terkini", "K1" in dec), ("P3 deepen", filled("PENGEMBANGAN.md", "Pendalaman")),
+             ("P4 explore", filled("PENGEMBANGAN.md", "Cabang")), ("K2 operator: pick a branch", "K2" in dec),
+             ("P5 stress-test", filled("ANALISIS.md", "Uji tekan")), ("K3 operator: accept handoff", "K3" in dec)]
+    print(f"status: {fm.get('status')}")
+    for name, done in steps:
+        print(f"[{'x' if done else ' '}] {name}")
+    nxt = next((n for n, done in steps if not done), "done: run export, then use wf-story")
+    print(f"next: {nxt}")
+    return 0
+
+
+def cmd_export(d):
+    d = pathlib.Path(d).resolve()
+    fm, body = frontmatter(read(d / "PREMISE.md"))
+    terk = clean(sections(body).get("Terkini", ""))
+    hf = sections(read(d / "HANDOFF.md"))
+    bahan = dict(re.findall(r"^(?:<!-- )?- (\w+): (.+?)(?: -->)?$", clean(hf.get("Bahan wf-story", "")), re.M))
+    missing = [k for k in BAHAN if k not in bahan]
+    if not terk or missing:
+        print(f"not ready: fill Terkini and HANDOFF lines {missing}", file=sys.stderr)
+        return 1
+    if fm.get("status") != "siap":
+        print("WARNING: premise is still draf (K3 not recorded)", file=sys.stderr)
+    out = ["Mulai proyek cerita baru di repo ini. Ikuti AGENTS.md dan WORKFLOW.md.", "",
+           "Premis (kata asli):", terk, "",
+           f"Genre/bentuk: {bahan['Genre']}", f"Pembaca target dan rating: {bahan['Target']}",
+           f"Bahasa, panjang: {fm.get('output-language', 'id')}, {bahan['Panjang']}",
+           f"Nada: {bahan['Nada']}", f"Wajib ada / dilarang: {bahan['Pembatas']}", "Mode: checkpoint", "",
+           "Kerjakan T0, lalu T1 (atau lewati T1 bila konsep sudah jelas) dan berhenti di K1."]
+    mf = d / "MISTERI.md"
+    if mf.exists():
+        out += ["", "## Lampiran rahasia penulis (masukkan ke BIBLE, jangan bocorkan sebelum waktunya)",
+                read(mf).split("\n", 1)[1].strip()]
+    print("\n".join(out))
+    return 0
 
 
 def parse_links(root, errs):
@@ -536,6 +649,41 @@ def _longest(p):
     return max((l for l in read(p).splitlines()), key=len)
 
 
+MYSTERY = """<!-- premise: {pid} -->
+# Misteri
+
+## Kebenaran
+| Unsur | Isi |
+|---|---|
+| Pelaku | Ani |
+| Motif | uji |
+| Sarana | uji |
+| Kesempatan | uji |
+| Kejadian sebenarnya | uji |
+
+## Tersangka
+| Tokoh | Motif tampak | Rahasia | Status |
+|---|---|---|---|
+| Ani | u | u | pelaku |
+| Budi | u | u | bukan |
+| Cici | u | u | bukan |
+
+## Petunjuk
+| ID | Petunjuk | Menunjuk | Ditanam | Jenis | Penjelasan |
+|---|---|---|---|---|---|
+| P1 | u | Ani | awal | asli | u |
+| P2 | u | Ani | awal | asli | u |
+| P3 | u | Ani | tengah | asli | u |
+| P4 | u | Budi | tengah | pengecoh | u |
+"""
+
+
+def _mystery(a):
+    _sub(a / "PREMISE.md", r"^status: siap$", "status: siap\nmodul: misteri")
+    (a / "MISTERI.md").write_text(MYSTERY.format(pid=a.name), encoding="utf-8")
+    return a / "MISTERI.md"
+
+
 def mutations():
     A, B, K = "PREMISE.md", "ANALISIS.md", "PENGEMBANGAN.md"
     return [
@@ -575,6 +723,11 @@ def mutations():
         ("AGENTS rule removed", "REPO", lambda r, a, b: _sub(r / "AGENTS.md", r"^.*Never tamper.*\n", "")),
         ("template missing", "REPO", lambda r, a, b: (r / "templates/HANDOFF.md").unlink()),
         ("broken doc link", "REPO", lambda r, a, b: (r / "README.md").write_text(read(r / "README.md") + "\n[x](nope.md)\n", encoding="utf-8")),
+        ("mystery file missing", "FILE", lambda r, a, b: _mystery(a).unlink()),
+        ("mystery truth empty", "MISTERI", lambda r, a, b: _mod(_mystery(a), "Kebenaran", lambda d: _set(d, "Motif", 1, ""))),
+        ("mystery two culprits", "TERSANGKA", lambda r, a, b: _mod(_mystery(a), "Tersangka", lambda d: _set(d, "Budi", 3, "pelaku"))),
+        ("mystery clue planted too late", "PETUNJUK", lambda r, a, b: _mod(_mystery(a), "Petunjuk", lambda d: _set(d, "P3", 3, "akhir"))),
+        ("mystery no red herring", "PETUNJUK", lambda r, a, b: _mod(_mystery(a), "Petunjuk", lambda d: d.remove(_row(d, "P4")))),
         ("stray file", "STRAY", lambda r, a, b: (r / "premises/notes.txt").write_text("x", encoding="utf-8")),
     ]
 
@@ -613,6 +766,11 @@ def selftest():
     ctl = run_all(r)
     if ctl:
         fails.append(("positive control (valid link)", ctl[:3]))
+    r, a, b = fresh()
+    _mystery(a)
+    ctl = run_all(r)
+    if ctl:
+        fails.append(("positive control (mystery)", ctl[:3]))
     ms = mutations()
     for name, code, fn in ms:
         r, a, b = fresh()
@@ -624,7 +782,7 @@ def selftest():
     for name, info in fails:
         print(f"SELFTEST MISS: {name} -> {info}")
     print(f"selftest: {len(ms) - sum(1 for f in fails if not f[0].startswith('positive'))}/{len(ms)} mutations detected, "
-          f"{2 - sum(1 for f in fails if f[0].startswith('positive'))}/2 controls pass")
+          f"{3 - sum(1 for f in fails if f[0].startswith('positive'))}/3 controls pass")
     return not fails
 
 
@@ -637,6 +795,11 @@ def report(errs, label):
 
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else "all"
+    if cmd == "new" and len(argv) > 3:
+        modul = argv[argv.index("--modul") + 1] if "--modul" in argv[:-1] else None
+        return cmd_new(argv[2], argv[3], modul)
+    if cmd in ("status", "export") and len(argv) > 2:
+        return (cmd_status if cmd == "status" else cmd_export)(argv[2])
     if cmd == "hash" and len(argv) > 2:
         cmd_hash(argv[2], "--write" in argv)
         return 0
