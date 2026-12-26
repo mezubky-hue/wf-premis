@@ -43,6 +43,7 @@ Gate failed: fix the cause; never change the gate. At most 2 repair rounds per g
 - **P3** Fill the 8 elements with premise-specific choices, not generic filler. New material is `tambahan`.
 - **P4** Write `branches` genuinely different directions (axes: mesin-konflik, sudut-pandang, genre, akhir, latar, tema), each with strongest scene and risk. At most one recommendation; do not choose for the operator.
 - **P5** Answer the stress questions with evidence from `Terkini`; fix or log accepted risk. Use an independent verifier (fresh context, another agent, or the operator); otherwise write "ditinjau sendiri".
+- **Timeline** After K2, offer `KRONOLOGI.md` (template) so the operator can add events, scenes, and mood by code; `export` includes it.
 - **P6** Compile `HANDOFF.md`, complete the checklist, ask the operator for K3.
 
 ## Multiple premises

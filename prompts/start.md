@@ -48,3 +48,9 @@ Kembangkan premises/[id]: [ide baru / bagian yang mau diubah]. Jangan ubah Asli.
 ```text
 Serah terima premises/[id]. Setelah K3, jalankan check.py export dan berikan hasilnya untuk saya tempel di wf-story.
 ```
+
+## Add an event, scene, or mood
+
+```text
+Di premises/[id]/KRONOLOGI.md, setelah [kode], tambah: [kejadian/adegan/nuansa]. Beri kode sisipan (mis. A51), jangan ubah kode lama, cek tabrakan dengan bagian lain, lalu commit dan push ke main.
+```

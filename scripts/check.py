@@ -495,10 +495,10 @@ def cmd_export(d):
            f"Bahasa, panjang: {fm.get('output-language', 'id')}, {bahan['Panjang']}",
            f"Nada: {bahan['Nada']}", f"Wajib ada / dilarang: {bahan['Pembatas']}", "Mode: checkpoint", "",
            "Kerjakan T0, lalu T1 (atau lewati T1 bila konsep sudah jelas) dan berhenti di K1."]
-    mf = d / "MISTERI.md"
-    if mf.exists():
-        out += ["", "## Lampiran rahasia penulis (masukkan ke BIBLE, jangan bocorkan sebelum waktunya)",
-                read(mf).split("\n", 1)[1].strip()]
+    for name, label in (("MISTERI.md", "rahasia penulis (masukkan ke BIBLE, jangan bocorkan sebelum waktunya)"),
+                        ("KRONOLOGI.md", "kronologi (bahan OUTLINE)")):
+        if (d / name).exists():
+            out += ["", f"## Lampiran {label}", read(d / name).split("\n", 1)[1].strip()]
     print("\n".join(out))
     return 0
 
