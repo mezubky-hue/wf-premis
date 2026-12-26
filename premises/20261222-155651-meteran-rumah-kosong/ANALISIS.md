@@ -24,7 +24,7 @@
 | T6 | Koherensi | kritis | poin 3, poin 6 | Pelaku membiarkan meteran berputar | Ia mengira rumah tersegel; Marni menyambung diam-diam; audit memaksa semua meter difoto | selesai |
 | T7 | Janji genre | tinggi | global | Pelaku terlalu jelas | Logline tidak menunjuk orang; Tarno dan Marni diberi kesempatan nyata | selesai |
 | T8 | Janji genre | tinggi | global | Petunjuk tidak menempatkan pelaku di lokasi | Tambah P8 pematah alibi dan P1 yang lebih khas | selesai |
-| T9 | Janji genre | sedang | poin 6 | Poin asli ini sendiri mengarahkan curiga ke pemberi kerja | Operator dapat mengubah poin 6 atau menambah pihak lain yang berkepentingan | terbuka |
+| T9 | Janji genre | sedang | poin 6 | Poin asli ini sendiri mengarahkan curiga ke pemberi kerja | Poin 6 diubah menjadi beberapa orang atas delegasi operator | selesai |
 
 ## Uji tekan
 | No | Pertanyaan | Jawaban | Bukti |

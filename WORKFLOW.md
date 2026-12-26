@@ -13,7 +13,7 @@ Input: a raw premise (for example a list of 6 points). Output: a diagnosed, deep
 
 ## Modes and settings
 
-`mode: checkpoint` (default): the operator decides K1-K3. `mode: auto`: the agent decides K1-K2, tagged `auto`; K3 and any dropped point stay operator-only. Settings live in [`config/defaults.md`](config/defaults.md); override per premise in the `PREMISE.md` front matter.
+`mode: auto` (default): the agent decides K1-K2 itself by best practice, tags them `auto`, and reports what it chose; K3 and any dropped point stay operator-only. `mode: checkpoint`: the operator decides K1-K3. Settings live in [`config/defaults.md`](config/defaults.md); override per premise in the `PREMISE.md` front matter.
 
 ## Stages
 

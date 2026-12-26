@@ -31,6 +31,7 @@ Operating rules for any AI agent or model running this workflow. Instructions ar
 
 ## Working rules
 
+- In `mode: auto` do not stop to ask about K1-K2 or repo commits the operator already requested: pick the best-practice option, record it, report it.
 - The operator decides direction, which points may be dropped, branch choice, and acceptance. The agent diagnoses, proposes, writes, verifies.
 - Preserve intent: every change traces to an original point or is labeled `tambahan` (addition).
 - Load minimum: `PREMISE.md` plus the current stage's artifact. Write once, edit locally, report in at most 8 lines.

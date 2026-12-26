@@ -19,3 +19,8 @@ Agen konteks baru menemukan 8 masalah logika (3 kritis, 3 tinggi, 2 sedang). Dra
 - Validator memeriksa struktur, bukan apakah teka-teki bisa dipecahkan.
 - `new`, `status`, `export` diuji manual, tidak tercakup selftest.
 - Tata kelola air desa dan jalur calo belum diriset.
+
+## Lanjutan 2026-12-26
+- Atas instruksi operator ("putuskan langsung yang bestpractice"): default `mode` menjadi `auto` (K3 dan poin dibuang tetap milik operator), poin 6 premis diamendemen, K1 dan K2 (C2) diputuskan.
+- Tinjauan independen kedua atas revisi: 6 temuan (2 kritis, 3 tinggi, 1 sedang), semuanya direvisi; hasil revisi ini tidak ditinjau lagi.
+- Batas "Revisinya belum ditinjau ulang" di atas digantikan oleh catatan ini.

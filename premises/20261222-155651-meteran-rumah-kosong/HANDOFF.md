@@ -2,15 +2,15 @@
 # Serah terima
 
 ## Daftar periksa
-- [ ] Asli utuh (hash cocok)
-- [ ] Jejak lengkap, setiap poin tercatat
-- [ ] Tidak ada temuan kritis atau tinggi yang terbuka
-- [ ] Cabang terpilih tercatat (K2)
-- [ ] Uji tekan selesai
-- [ ] Isolasi lolos (check.py isolation)
+- [x] Asli utuh (hash cocok)
+- [x] Jejak lengkap, setiap poin tercatat
+- [x] Tidak ada temuan kritis atau tinggi yang terbuka
+- [x] Cabang terpilih tercatat (K2)
+- [x] Uji tekan selesai
+- [x] Isolasi lolos (check.py isolation)
 
 ## Ringkasan
-Draf menunggu K1. Wening, pencatat meter baru, menelusuri air yang masih mengalir di rumah orang yang konon merantau, melawan atasannya sendiri, dengan tenggat 21 hari.
+Wening, pencatat meter baru, menelusuri air yang masih mengalir di rumah tersegel milik perantau, melawan kampung yang diuntungkan oleh diam, dengan tenggat 21 hari. Arah terpilih C2 dengan petunjuk adil dari C1. Menunggu K3.
 
 ## Bahan wf-story
 - Premis: lihat Terkini
