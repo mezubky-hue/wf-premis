@@ -8,7 +8,7 @@ Darsi dikira merantau, padahal ia mati di bak tua enam tahun lalu di tangan Pak 
 | Kode | Waktu | Kejadian |
 |---|---|---|
 | K10 | Sebelum kejadian | Bak lama dimatikan; Darsi tahu mata air dialihkan lalu mengadu ke pengelola |
-| K20 | Malam kejadian, sebelum 21.45 | Hujan; Darsi bertengkar dengan Tarno dekat bak, lalu Tarno ke pos ronda |
+| K20 | Malam kejadian, sebelum 21.45 | Kemarau; Darsi bertengkar dengan Tarno dekat bak, lalu Tarno ke pos ronda |
 | K30 | 22.00 | Bidan melihat Darsi menunggu sendirian |
 | K40 | Sekitar 22.00-22.30 | Harun mendorong Darsi ke ceruk penguras, tidak menolong, lalu menutup dan mengecornya |
 | K50 | 22.30 ke atas | Harun memaraf kartu rumah katup; Marni melihatnya pulang berlumur semen dan menemukan karbon aduan |

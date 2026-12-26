@@ -1,6 +1,6 @@
 ---
 id: 20261222-155651-meteran-rumah-kosong
-status: draf
+status: siap
 modul: misteri
 mode: auto
 sha256: 3e52ec76f3c1e32276c9521bd07addeb6c51310d5e9aa4181a4a613280a537f8
@@ -46,3 +46,4 @@ Pertanyaan utama: siapa yang menyalakan air di rumah itu, dan siapa yang berkiri
 | Amendemen | Poin 6 asli diganti dari satu pemberi kerja menjadi beberapa orang; operator mendelegasikan: "putuskan langsung yang bestpractice" | operator | 2026-12-26 |
 | K1 | Terkini diterima | auto | 2026-12-26 |
 | K2 | Pilih cabang C2 (kampung diuntungkan oleh diam), dengan petunjuk adil dari C1 | auto | 2026-12-26 |
+| K3 | serah terima diterima; instruksi operator: "mulai kerjakan bagian di wf-story" | operator | 2026-12-26 |
